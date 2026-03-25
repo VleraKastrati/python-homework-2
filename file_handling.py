@@ -8,7 +8,7 @@ try:
         else:
             words = text.split()
             lines = text.split("\n")
-            print("Total words:", len(words))
-            print("Shortest line:", min(lines, key=len))
+            print(f"Total words: {len(words)}")
+            print(f"Shortest line: {min(lines, key=len)}")
 except FileNotFoundError:
     print("File not found")
